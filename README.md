@@ -8,5 +8,5 @@ Personal finance tracker — React + TypeScript frontend, Flask REST API backend
 - DB: PostgreSQL (Neon free tier)
 
 ## Structure
-- ackend/ — Flask API
-- rontend/ — React app
+- backend/ — Flask API
+- frontend/ — React app
